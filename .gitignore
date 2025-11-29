@@ -1,0 +1,62 @@
+# Virtual environments
+venv/
+.env/
+.env
+*.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+build/
+
+# Byte-compiled / caches
+*.pyc
+*.pyd
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# executables and dynamic libs (from venv)
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+htmlcov/
+
+# Node (if any)
+node_modules/
+
+# mac/windows temp
+*.swp
+*.swo
+
+# secrets
+secret.*
+credentials.*
